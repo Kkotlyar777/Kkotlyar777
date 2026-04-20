@@ -1,18 +1,19 @@
 <div align="center">
 
 <a href="https://github.com/Kkotlyar777">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7c3aed&height=220&section=header&text=L1MB0&fontColor=ffffff&fontSize=90&fontAlignY=38&desc=%3E%20Full-Stack%20Developer_&descSize=18&descAlignY=62&animation=fadeIn" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7c3aed&height=220&section=header&text=L1MB0&fontColor=ffffff&fontSize=90&fontAlignY=38&desc=%3E%20Middle%20Frontend%20Developer_&descSize=18&descAlignY=62&animation=fadeIn" alt="header"/>
 </a>
 
 <a href="https://github.com/Kkotlyar777">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=%3E+whoami;%3E+Kirill+Kotlyar+%40+L1MB0;%3E+TypeScript+%E2%80%A2+Next.js+%E2%80%A2+Node.js;%3E+Building+full-stack+things;%3E+%D0%9A%D0%BE%D0%B4%D0%B8%D1%80%D1%83%D1%8E%2C+%D0%BB%D0%BE%D0%BC%D0%B0%D1%8E%2C+%D1%83%D1%87%D1%83%D1%81%D1%8C" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=%3E+whoami;%3E+Kirill+Kotlyar+%40+L1MB0;%3E+Middle+Frontend+%E2%80%94+React+%E2%80%A2+Next.js+%E2%80%A2+TS;%3E+SSR%2FSSG%2C+perf%2C+heavy+lists%2C+state;%3E+%D0%97%D0%B0%D0%BC%D0%B5%D1%80%D1%8B%2C+%D0%BF%D1%80%D0%BE%D1%84%D0%B0%D0%B9%D0%BB%D0%B5%D1%80%2C+%D0%B0+%D0%BD%D0%B5+%D0%B4%D0%BE%D0%B3%D0%B0%D0%B4%D0%BA%D0%B8" alt="typing"/>
 </a>
 
 <br/>
 
 <img src="https://komarev.com/ghpvc/?username=Kkotlyar777&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" alt="views"/>
 <img src="https://img.shields.io/github/followers/Kkotlyar777?style=for-the-badge&color=7c3aed&labelColor=0d1117&logo=github" alt="followers"/>
-<img src="https://img.shields.io/badge/STATUS-WORKING_FROM_HOME-22c55e?style=for-the-badge&labelColor=0d1117" alt="status"/>
+<img src="https://img.shields.io/badge/MOSCOW-RU-22c55e?style=for-the-badge&labelColor=0d1117&logo=googlemaps&logoColor=white" alt="location"/>
+<img src="https://img.shields.io/badge/EXP-3.5+_YEARS-f59e0b?style=for-the-badge&labelColor=0d1117" alt="exp"/>
 
 </div>
 
@@ -24,11 +25,13 @@
 const L1MB0 = {
   name:     "Kirill Kotlyar",
   alias:    "L1MB0",
-  role:     "Full-Stack Developer",
-  stack:    ["TypeScript", "Next.js", "Node.js", "React"],
-  focus:    ["Auth systems", "Full-stack apps", "Clean UI"],
-  status:   "🏠 working from home",
-  learning: "always",
+  age:      21,
+  role:     "Middle Frontend Developer",
+  location: "Moscow, RU",
+  stack:    ["React", "Next.js", "TypeScript", "Tailwind"],
+  focus:    ["SSR/SSG", "Performance", "Heavy lists", "State"],
+  motto:    "Замеры и профайлер, а не догадки",
+  english:  "B2",
 } as const;
 ```
 
@@ -37,17 +40,23 @@ const L1MB0 = {
 <td valign="top" width="50%">
 
 ### 🇬🇧 EN
-Full-stack developer focused on **TypeScript**, **Next.js** and **Node.js**.
-I build authorization systems, full-stack apps and clean UIs.
-Currently shipping side projects and sharpening the stack.
+Middle Frontend Developer with **3.5+ years** of product experience.
+Core stack: **React · Next.js · TypeScript**.
+
+Strong sides: SSR/SSG, rendering and performance (real measurements — not guesses), complex lists and state, component architecture. Comfortable with Tailwind, TanStack Query, Zustand, Zod.
+
+Previously: **СМИ2** (high-traffic news feed), **Joy Dev** (e-com admin panel). Still shipping side projects and freelance on fl.ru.
 
 </td>
 <td valign="top" width="50%">
 
 ### 🇷🇺 RU
-Full-stack разработчик, работаю с **TypeScript**, **Next.js** и **Node.js**.
-Делаю системы авторизации, full-stack приложения и аккуратные UI.
-Пилю пет-проекты и качаю стек.
+Middle Frontend с **3.5+ годами** продуктового опыта.
+Основной стек: **React · Next.js · TypeScript**.
+
+Сильные стороны: SSR/SSG, рендеринг и производительность (замеры, а не догадки), сложные списки и состояния, архитектура компонентов. Хорошо знаю Tailwind, TanStack Query, Zustand, Zod.
+
+Опыт: **СМИ2** (лента высокой нагрузки), **Joy Dev** (админка e-com). Параллельно — пет-проекты и фриланс на fl.ru.
 
 </td>
 </tr>
@@ -59,37 +68,88 @@ Full-stack разработчик, работаю с **TypeScript**, **Next.js**
 
 <div align="center">
 
-**Languages**
+**Core**
 <br/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
-**Frontend**
-<br/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
-<img src="https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
-
-**Backend**
-<br/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
-<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
 
-**Tools**
+**Styling & UI**
+<br/>
+<img src="https://img.shields.io/badge/TailwindCSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+<img src="https://img.shields.io/badge/SASS-CC6699?style=for-the-badge&logo=sass&logoColor=white" />
+<img src="https://img.shields.io/badge/Material_UI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
+<img src="https://img.shields.io/badge/Radix_UI-161618?style=for-the-badge&logo=radixui&logoColor=white" />
+<img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white" />
+<img src="https://img.shields.io/badge/GSAP-88CE02?style=for-the-badge&logo=greensock&logoColor=white" />
+
+**State & Data**
+<br/>
+<img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=for-the-badge&logo=reactquery&logoColor=white" />
+<img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" />
+<img src="https://img.shields.io/badge/Zustand-000000?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Zod-3068B7?style=for-the-badge&logo=zod&logoColor=white" />
+<img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white" />
+
+**Testing & Quality**
+<br/>
+<img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
+<img src="https://img.shields.io/badge/Testing_Library-E33332?style=for-the-badge&logo=testinglibrary&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Storybook-FF4785?style=for-the-badge&logo=storybook&logoColor=white" />
+
+**DevOps & Tools**
 <br/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 
 </div>
+
+---
+
+## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="26px"/> &nbsp;`./experience.sh`
+
+```
+┌──────────────────────────────────────────────────────────────────────────┐
+│  2024.03 — 2025.11    СМИ2              Middle Frontend Developer        │
+├──────────────────────────────────────────────────────────────────────────┤
+│  ▸ News feed virtualization (react-window)  →  25-30 FPS → 55-60 FPS     │
+│  ▸ SSR cache + ISR for top pages            →  TTFB 600ms → 180ms        │
+│  ▸ LCP under 2s on 75th percentile (Vercel Analytics)                    │
+│  ▸ WebView mobile client: native bridge, push, pull-to-refresh           │
+│  ▸ 10-15 PR code reviews per week, co-authored component guidelines      │
+│  ▸ Fixed SSR memory leak via heap snapshot → container restarts 3/day→0  │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  2023.06 — 2024.03    Joy Dev           Junior-Middle Frontend           │
+├──────────────────────────────────────────────────────────────────────────┤
+│  ▸ CRA → Next.js App Router migration, Redux Saga → TanStack + Zustand   │
+│  ▸ Codebase shrunk ~30%, dropped 4 of 7 sagas                            │
+│  ▸ 20+ Storybook components on Radix UI + Tailwind                       │
+│  ▸ Playwright E2E for checkout: prod bugs 2/mo → 1 in 6 months           │
+│  ▸ First FSD attempt didn't land; re-shaped after team retro             │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  2022.11 — 2023.05    Гуд Моторс        Junior Frontend                  │
+├──────────────────────────────────────────────────────────────────────────┤
+│  ▸ Credit calculator: jQuery → React + Zod, 3-5 bugs/wk → rare           │
+│  ▸ Code-splitting & lazy-loading: first load 4s → 2.5s on 4G             │
+│  ▸ Jest + RTL for business logic — coverage where it actually breaks     │
+└──────────────────────────────────────────────────────────────────────────┘
+
+┌──────────────────────────────────────────────────────────────────────────┐
+│  2022.11 — present    fl.ru             Freelance Frontend (part-time)   │
+├──────────────────────────────────────────────────────────────────────────┤
+│  ▸ 10+ landings and e-commerce projects on Next.js                       │
+│  ▸ API integrations and custom components, end-to-end delivery           │
+└──────────────────────────────────────────────────────────────────────────┘
+```
 
 ---
 
@@ -152,12 +212,24 @@ Full-stack разработчик, работаю с **TypeScript**, **Next.js**
 
 ---
 
+## <img src="https://media.giphy.com/media/du3J3cXyzhj75IOgvA/giphy.gif" width="26px"/> &nbsp;`./education.sh`
+
+- 🎓 **University of Donja Gorica** — IT & Management · Information Systems Developer · 2026
+- 📜 **Balun Courses** — System Design · 2025
+- 📜 **Purple School** — Frontend Developer (Next.js) · 2024
+- 🌐 Languages: **Russian** (native) · **English** B2
+
+---
+
 <div align="center">
 
 ### <img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="26px"/> &nbsp;`./connect.sh`
 
-<a href="mailto:alsathwork@gmail.com">
+<a href="mailto:kkotlyar777@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="https://www.fl.ru/users/kirill-kotlyar/portfolio/">
+  <img src="https://img.shields.io/badge/FL.ru_Portfolio-1976D2?style=for-the-badge&logo=firefox&logoColor=white" />
 </a>
 <a href="https://github.com/Kkotlyar777">
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />

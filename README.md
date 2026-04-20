@@ -1,11 +1,11 @@
 <div align="center">
 
 <a href="https://github.com/Kkotlyar777">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7c3aed&height=220&section=header&text=L1MB0&fontColor=ffffff&fontSize=90&fontAlignY=38&desc=%3E%20Middle%20Frontend%20Developer_&descSize=18&descAlignY=62&animation=fadeIn" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7c3aed&height=220&section=header&text=Kirill%20Kotlyar&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=%3E%20Middle%20Frontend%20Developer_&descSize=18&descAlignY=62&animation=fadeIn" alt="header"/>
 </a>
 
 <a href="https://github.com/Kkotlyar777">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=%3E+whoami;%3E+Kirill+Kotlyar+%40+L1MB0;%3E+Middle+Frontend+%E2%80%94+React+%E2%80%A2+Next.js+%E2%80%A2+TS;%3E+SSR%2FSSG%2C+perf%2C+heavy+lists%2C+state;%3E+%D0%97%D0%B0%D0%BC%D0%B5%D1%80%D1%8B%2C+%D0%BF%D1%80%D0%BE%D1%84%D0%B0%D0%B9%D0%BB%D0%B5%D1%80%2C+%D0%B0+%D0%BD%D0%B5+%D0%B4%D0%BE%D0%B3%D0%B0%D0%B4%D0%BA%D0%B8" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=%3E+whoami;%3E+Kirill+Kotlyar;%3E+Middle+Frontend+%E2%80%94+React+%E2%80%A2+Next.js+%E2%80%A2+TS;%3E+SSR%2FSSG%2C+perf%2C+heavy+lists%2C+state;%3E+%D0%97%D0%B0%D0%BC%D0%B5%D1%80%D1%8B%2C+%D0%BF%D1%80%D0%BE%D1%84%D0%B0%D0%B9%D0%BB%D0%B5%D1%80%2C+%D0%B0+%D0%BD%D0%B5+%D0%B4%D0%BE%D0%B3%D0%B0%D0%B4%D0%BA%D0%B8" alt="typing"/>
 </a>
 
 <br/>
@@ -22,9 +22,8 @@
 ## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="26px"/> &nbsp;`./about.sh`
 
 ```ts
-const L1MB0 = {
+const kirill = {
   name:     "Kirill Kotlyar",
-  alias:    "L1MB0",
   age:      21,
   role:     "Middle Frontend Developer",
   location: "Moscow, RU",

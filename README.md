@@ -1,11 +1,11 @@
 <div align="center">
 
 <a href="https://github.com/Kkotlyar777">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7c3aed&height=220&section=header&text=Kirill%20Kotlyar&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=%3E%20Middle%20Frontend%20Developer_&descSize=18&descAlignY=62&animation=fadeIn" alt="header"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:7c3aed&height=220&section=header&text=Kirill%20Kotlyar&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=%3E%20Middle%20Fullstack%20Developer_&descSize=18&descAlignY=62&animation=fadeIn" alt="header"/>
 </a>
 
 <a href="https://github.com/Kkotlyar777">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=%3E+whoami;%3E+Kirill+Kotlyar;%3E+Middle+Frontend+%E2%80%94+React+%E2%80%A2+Next.js+%E2%80%A2+TS;%3E+SSR%2FSSG%2C+perf%2C+heavy+lists%2C+state;%3E+%D0%97%D0%B0%D0%BC%D0%B5%D1%80%D1%8B%2C+%D0%BF%D1%80%D0%BE%D1%84%D0%B0%D0%B9%D0%BB%D0%B5%D1%80%2C+%D0%B0+%D0%BD%D0%B5+%D0%B4%D0%BE%D0%B3%D0%B0%D0%B4%D0%BA%D0%B8" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=%3E+whoami;%3E+Kirill+Kotlyar;%3E+Middle+Fullstack+%E2%80%94+React+%E2%80%A2+Next.js+%E2%80%A2+Node.js;%3E+SSR%2FSSG%2C+perf%2C+heavy+lists%2C+state;%3E+%D0%97%D0%B0%D0%BC%D0%B5%D1%80%D1%8B%2C+%D0%BF%D1%80%D0%BE%D1%84%D0%B0%D0%B9%D0%BB%D0%B5%D1%80%2C+%D0%B0+%D0%BD%D0%B5+%D0%B4%D0%BE%D0%B3%D0%B0%D0%B4%D0%BA%D0%B8" alt="typing"/>
 </a>
 
 <br/>
@@ -25,9 +25,9 @@
 const kirill = {
   name:     "Kirill Kotlyar",
   age:      21,
-  role:     "Middle Frontend Developer",
+  role:     "Middle Fullstack Developer",
   location: "Moscow, RU",
-  stack:    ["React", "Next.js", "TypeScript", "Tailwind"],
+  stack:    ["React", "Next.js", "TypeScript", "Node.js", "NestJS"],
   focus:    ["SSR/SSG", "Performance", "Heavy lists", "State"],
   motto:    "Замеры и профайлер, а не догадки",
   english:  "B2",
@@ -39,23 +39,23 @@ const kirill = {
 <td valign="top" width="50%">
 
 ### 🇬🇧 EN
-Middle Frontend Developer with **3.5+ years** of product experience.
-Core stack: **React · Next.js · TypeScript**.
+Middle Fullstack Developer with a frontend focus and **3.5+ years** of product experience.
+Core stack: **React · Next.js · TypeScript · Node.js · NestJS**.
 
 Strong sides: SSR/SSG, rendering and performance (real measurements — not guesses), complex lists and state, component architecture. Comfortable with Tailwind, TanStack Query, Zustand, Zod.
 
-Previously: **СМИ2** (high-traffic news feed), **Joy Dev** (e-com admin panel). Still shipping side projects and freelance on fl.ru.
+Currently: **СМИ2** (news aggregator, 12M monthly visitors). Previously: **Joy Dev** (e-com admin panel). Still shipping side projects and freelance on fl.ru.
 
 </td>
 <td valign="top" width="50%">
 
 ### 🇷🇺 RU
-Middle Frontend с **3.5+ годами** продуктового опыта.
-Основной стек: **React · Next.js · TypeScript**.
+Middle Fullstack с фокусом на фронтенд и **3.5+ годами** продуктового опыта.
+Основной стек: **React · Next.js · TypeScript · Node.js · NestJS**.
 
 Сильные стороны: SSR/SSG, рендеринг и производительность (замеры, а не догадки), сложные списки и состояния, архитектура компонентов. Хорошо знаю Tailwind, TanStack Query, Zustand, Zod.
 
-Опыт: **СМИ2** (лента высокой нагрузки), **Joy Dev** (админка e-com). Параллельно — пет-проекты и фриланс на fl.ru.
+Сейчас: **СМИ2** (новостной агрегатор, 12 млн посетителей в месяц). Ранее: **Joy Dev** (админка e-com). Параллельно — пет-проекты и фриланс на fl.ru.
 
 </td>
 </tr>
@@ -91,6 +91,13 @@ Middle Frontend с **3.5+ годами** продуктового опыта.
 <img src="https://img.shields.io/badge/Zod-3068B7?style=for-the-badge&logo=zod&logoColor=white" />
 <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=for-the-badge&logo=reacthookform&logoColor=white" />
 
+**Backend**
+<br/>
+<img src="https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white" />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
+<img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
+<img src="https://img.shields.io/badge/Redis-FF4438?style=for-the-badge&logo=redis&logoColor=white" />
+
 **Testing & Quality**
 <br/>
 <img src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" />
@@ -103,6 +110,9 @@ Middle Frontend с **3.5+ годами** продуктового опыта.
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 <img src="https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
 <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
+<img src="https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white" />
+<img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
 <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
 
@@ -114,28 +124,30 @@ Middle Frontend с **3.5+ годами** продуктового опыта.
 
 ```
 ┌──────────────────────────────────────────────────────────────────────────┐
-│  2024.03 — 2025.11    СМИ2              Middle Frontend Developer        │
+│  2024.03 — present    СМИ2              Middle Fullstack Developer       │
 ├──────────────────────────────────────────────────────────────────────────┤
-│  ▸ News feed virtualization (react-window)  →  25-30 FPS → 55-60 FPS     │
-│  ▸ SSR cache + ISR for top pages            →  TTFB 600ms → 180ms        │
-│  ▸ LCP under 2s on 75th percentile (Vercel Analytics)                    │
-│  ▸ WebView mobile client: native bridge, push, pull-to-refresh           │
-│  ▸ 10-15 PR code reviews per week, co-authored component guidelines      │
-│  ▸ Fixed SSR memory leak via heap snapshot → container restarts 3/day→0  │
+│  ▸ ISR + SSR cache in Next.js   →  TTFB 600ms → 180ms, LCP p75 under 2s  │
+│  ▸ BFF on Node.js + Redis       →  5-6 requests → 1, API 450ms → 90ms    │
+│  ▸ Push service, NestJS+BullMQ  →  delivery 5min → 20s, CTR 3.1% → 4.7%  │
+│  ▸ Payments with webhooks       →  subscription conversion 1.8% → 2.6%   │
+│  ▸ SSR memory leak fixed        →  pod restarts 3-4/day → 0              │
+│  ▸ News feed virtualization     →  25-30 FPS → 55-60 FPS on Android      │
+│  ▸ Summaries & tags via LLM API →  ~15 min faster to publish             │
 └──────────────────────────────────────────────────────────────────────────┘
 
 ┌──────────────────────────────────────────────────────────────────────────┐
 │  2023.06 — 2024.03    Joy Dev           Junior-Middle Frontend           │
 ├──────────────────────────────────────────────────────────────────────────┤
-│  ▸ CRA → Next.js App Router migration, Redux Saga → TanStack + Zustand   │
-│  ▸ Codebase shrunk ~30%, dropped 4 of 7 sagas                            │
+│  ▸ Next.js → SPA (React, Vite), Redux Saga → TanStack Query + Zustand    │
+│  ▸ Codebase shrunk ~30%                                                  │
+│  ▸ Orders table on TanStack Table: 10,000+ orders open in 1s, was 6s     │
+│  ▸ Promo landings: Lighthouse 55 → 90+, mobile LCP 4s → 1.8s             │
 │  ▸ 20+ Storybook components on Radix UI + Tailwind                       │
 │  ▸ Playwright E2E for checkout: prod bugs 2/mo → 1 in 6 months           │
-│  ▸ First FSD attempt didn't land; re-shaped after team retro             │
 └──────────────────────────────────────────────────────────────────────────┘
 
 ┌──────────────────────────────────────────────────────────────────────────┐
-│  2022.11 — 2023.05    Гуд Моторс        Junior Frontend                  │
+│  2023.01 — 2023.05    Гуд Моторс        Junior Frontend                  │
 ├──────────────────────────────────────────────────────────────────────────┤
 │  ▸ Credit calculator: jQuery → React + Zod, 3-5 bugs/wk → rare           │
 │  ▸ Code-splitting & lazy-loading: first load 4s → 2.5s on 4G             │

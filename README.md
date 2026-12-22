@@ -223,8 +223,4 @@ Middle Fullstack с фокусом на фронтенд и **3.5+ годами*
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1f6feb,100:0d1117&height=120&section=footer&text=%3C%2F%3E%20with%20%E2%9D%A4&fontColor=ffffff&fontSize=18&animation=twinkling"/>
-
 </div>

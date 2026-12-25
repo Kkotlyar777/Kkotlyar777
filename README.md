@@ -213,7 +213,7 @@ Middle Fullstack с фокусом на фронтенд и **3.5+ годами*
 
 ### <img src="https://media.giphy.com/media/jpVnC65DmYeyRL4LHS/giphy.gif" width="26px"/> &nbsp;`./connect.sh`
 
-<a href="mailto:kkotlyar777@gmail.com">
+<a href="mailto:kotliarwork@gmail.com">
   <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://www.fl.ru/users/kirill-kotlyar/portfolio/">
